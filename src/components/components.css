@@ -1,0 +1,36 @@
+
+.scorePanel{
+    min-height: 15vh;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 3px;
+    margin:10px;
+    display:flex;
+    flex-direction: row;
+        
+}
+
+.dispText{
+    min-width: 85%;
+    font-family: cursive, Arial, Helvetica, sans-serif;
+    font-size:xx-large;
+    color:white;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+
+}
+
+.scoreBoard{
+
+    font-family: cursive, Arial, Helvetica, sans-serif;
+    min-width: 15%;
+    font-size:large;
+    color:white;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    border:1px solid white;
+    
+}
