@@ -10,6 +10,8 @@ const fetchData = async(url: string)=>
     return result;
     }
 
+
+
    const {results}= await fetchData(BaseURL);
 
     const dataArray: {Name: string, ImgURL: string}[] = await Promise.all(
