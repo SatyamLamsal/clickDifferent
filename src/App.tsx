@@ -33,15 +33,9 @@ function App() {
         }
 
 
-    useEffect(() => {
-        console.log("Clicked array updated:", ...clickedArray);
-        
-
-    }, [clickedArray]); 
-
         useEffect(()=>{
                 const loadData = async () => {
-                        const result = await fetchIMG(9);
+                        const result = await fetchIMG(18);
                         setData(result);                        
                 };
                 loadData();
